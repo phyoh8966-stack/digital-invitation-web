@@ -13,7 +13,7 @@ export const siteConfig = {
   basic: { sampleUrl: "https://basic-package-sample.vercel.app/" },
   standard: { sampleUrl: "https://standard-package-sample.vercel.app//" },
   vip: { sampleUrl: "https://vip-package-sample.vercel.app/" },
-  vvip: { sampleUrl: "https://your-vvip-sample-link.vercel.app" },
+  vvip: { sampleUrl: "https://vvip-package-sample.vercel.app/" },
   custom: { sampleUrl: "https://your-custom-sample-link.vercel.app" },
 },
 };
