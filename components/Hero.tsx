@@ -1,7 +1,11 @@
 import { ArrowDown, ArrowUpRight, Sparkles } from "lucide-react";
 import { FloralMark } from "./FloralMark";
 
-export function Hero() {
+interface HeroProps {
+  onViewPackages?: () => void;
+}
+
+export function Hero({ onViewPackages }: HeroProps) {
   return (
     <section className="hero-section relative overflow-hidden px-5 pb-20 pt-6 sm:px-8 sm:pb-28 sm:pt-8">
       <div className="hero-topline mx-auto flex max-w-7xl items-center justify-between">
@@ -44,9 +48,14 @@ export function Hero() {
           ခေတ်မီ interactive features များကို အသုံးပြုလိုက်ပါ။
         </p>
         <div className="hero-actions">
-          <a className="button button-gold" href="#packages" lang="my">
+          <button
+            type="button"
+            className="button button-gold"
+            onClick={onViewPackages}
+            lang="my"
+          >
             Package များကြည့်ရန် <ArrowDown size={16} />
-          </a>
+          </button>
           <a className="button button-outline" href="#sample-demos" lang="my">
             <span className="play-dot" /> Sample ကြည့်ရန်
           </a>
