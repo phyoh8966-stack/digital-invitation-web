@@ -3,9 +3,10 @@ import { FloralMark } from "./FloralMark";
 
 interface HeroProps {
   onViewPackages?: () => void;
+  onViewSamples?: () => void;
 }
 
-export function Hero({ onViewPackages }: HeroProps) {
+export function Hero({ onViewPackages, onViewSamples }: HeroProps) {
   return (
     <section className="hero-section relative overflow-hidden px-5 pb-20 pt-6 sm:px-8 sm:pb-28 sm:pt-8">
       <div className="hero-topline mx-auto flex max-w-7xl items-center justify-between">
@@ -16,12 +17,22 @@ export function Hero({ onViewPackages }: HeroProps) {
             <span className="brand-caption">DIGITAL WEDDING STUDIO</span>
           </span>
         </a>
-        <a className="nav-demo hidden sm:inline-flex" href="#sample-demos" lang="my">
+        <button
+          type="button"
+          className="nav-demo hidden sm:inline-flex"
+          onClick={onViewSamples}
+          lang="my"
+        >
           Sample ကြည့်ရန် <ArrowUpRight size={14} />
-        </a>
-        <a className="mobile-demo sm:hidden" href="#sample-demos" aria-label="Sample ကြည့်ရန်">
+        </button>
+        <button
+          type="button"
+          className="mobile-demo sm:hidden"
+          onClick={onViewSamples}
+          aria-label="Sample ကြည့်ရန်"
+        >
           <ArrowUpRight size={18} />
-        </a>
+        </button>
       </div>
 
       <FloralMark className="hero-flower hero-flower-left" />
@@ -56,9 +67,14 @@ export function Hero({ onViewPackages }: HeroProps) {
           >
             Package များကြည့်ရန် <ArrowDown size={16} />
           </button>
-          <a className="button button-outline" href="#sample-demos" lang="my">
+          <button
+            type="button"
+            className="button button-outline"
+            onClick={onViewSamples}
+            lang="my"
+          >
             <span className="play-dot" /> Sample ကြည့်ရန်
-          </a>
+          </button>
         </div>
         <div className="hero-note">
           <span className="note-rule" />

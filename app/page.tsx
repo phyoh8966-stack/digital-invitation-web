@@ -11,6 +11,7 @@ import { SampleDemos } from "@/components/SampleDemos";
 
 export default function Home() {
   const [showPackages, setShowPackages] = useState(false);
+  const [showSamples, setShowSamples] = useState(false);
 
   const handleOpenPackages = () => {
     setShowPackages(true);
@@ -19,9 +20,19 @@ export default function Home() {
     }, 100);
   };
 
+  const handleOpenSamples = () => {
+    setShowSamples(true);
+    setTimeout(() => {
+      document.getElementById("sample-demos")?.scrollIntoView({ behavior: "smooth" });
+    }, 100);
+  };
+
   return (
     <main>
-      <Hero onViewPackages={handleOpenPackages} />
+      <Hero
+        onViewPackages={handleOpenPackages}
+        onViewSamples={handleOpenSamples}
+      />
 
       {showPackages && (
         <section className="packages-section" id="packages">
@@ -40,7 +51,8 @@ export default function Home() {
         </section>
       )}
 
-      <SampleDemos />
+      {showSamples && <SampleDemos />}
+
       <ComparisonTable />
       <OrderSteps />
       <ContactFooter />
