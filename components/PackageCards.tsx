@@ -46,16 +46,28 @@ export function PackageCards() {
                   <span>လူကြိုက်အများဆုံး</span>
                 </div>
               )}
+              {packageInfo.platform === "canva" && !packageInfo.highlight && (
+                <div className="best-ribbon" lang="my">
+                  <span>CANVA EDITION</span>
+                  <span>Canva ဖြင့်ဖန်တီးထားသည်</span>
+                </div>
+              )}
               <div className="card-topline">
                 <span className="card-number">{packageInfo.number}</span>
-                <span className="card-ornament" aria-hidden="true">✦</span>
+                <span className="card-ornament" aria-hidden="true">
+                  {packageInfo.platform === "canva" ? "CANVA ✦" : "✦"}
+                </span>
               </div>
               <h3 className="package-name">{packageInfo.name}</h3>
               <div className="price-line">
                 <span className="price">{packageInfo.price.replace(" Ks", "")}</span>
                 <span className="currency">Ks</span>
               </div>
-              <div className="price-caption">ONE-TIME PAYMENT · YOURS TO KEEP</div>
+              <div className="price-caption">
+                {packageInfo.platform === "canva"
+                  ? "CANVA INTERACTIVE WEB · FAST DELIVERY"
+                  : "ONE-TIME PAYMENT · YOURS TO KEEP"}
+              </div>
               <div className="card-divider"><span>❧</span></div>
               <ul className="feature-list" lang="my">
                 {packageInfo.features.map((feature) => (
@@ -82,7 +94,8 @@ export function PackageCards() {
                   rel="noreferrer"
                   lang="my"
                 >
-                  Sample ကြည့်ရန် <ExternalLink size={14} />
+                  {packageInfo.platform === "canva" ? "Canva Sample ကြည့်ရန်" : "Sample ကြည့်ရန်"}{" "}
+                  <ExternalLink size={14} />
                 </a>
               </div>
             </motion.article>

@@ -23,7 +23,24 @@ export function SampleDemos() {
             >
               <span className="sample-number">{packageInfo.number}</span>
               <span className="sample-copy">
-                <span className="sample-tier">{packageInfo.name}</span>
+                <span style={{ display: "flex", alignItems: "center", gap: "0.45rem", flexWrap: "wrap" }}>
+                  <span className="sample-tier">{packageInfo.name}</span>
+                  {packageInfo.platform === "canva" && (
+                    <span
+                      style={{
+                        fontSize: "0.65rem",
+                        fontWeight: 600,
+                        letterSpacing: "0.06em",
+                        padding: "0.15rem 0.5rem",
+                        borderRadius: "999px",
+                        border: "1px solid currentColor",
+                        opacity: 0.85,
+                      }}
+                    >
+                      CANVA
+                    </span>
+                  )}
+                </span>
                 <span className="sample-price">{packageInfo.price}</span>
               </span>
               <span className="sample-link-icon" aria-label={`Open ${packageInfo.name} sample in a new tab`}>

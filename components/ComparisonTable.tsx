@@ -25,7 +25,14 @@ export function ComparisonTable() {
                   <th scope="col" className="feature-heading">Included features</th>
                   {packages.map((item) => (
                     <th scope="col" key={item.id} className={item.highlight ? "table-highlight" : ""}>
-                      <span>{item.name}</span>
+                      <span>
+                        {item.name}
+                        {item.platform === "canva" && (
+                          <span style={{ display: "block", fontSize: "0.65rem", letterSpacing: "0.08em", opacity: 0.75 }}>
+                            CANVA EDITION
+                          </span>
+                        )}
+                      </span>
                       <small>{item.price}</small>
                     </th>
                   ))}
