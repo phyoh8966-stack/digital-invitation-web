@@ -10,10 +10,10 @@ export function Hero({ onViewPackages, onViewSamples }: HeroProps) {
   return (
     <section className="hero-section relative overflow-hidden px-5 pb-20 pt-6 sm:px-8 sm:pb-28 sm:pt-8">
       <div className="hero-topline mx-auto flex max-w-7xl items-center justify-between">
-        <a href="#" className="brand-lockup" aria-label="Golden Hour Invitations home">
+        <a href="#" className="brand-lockup" aria-label="Surprise Invitations home">
           <span className="brand-icon"><FloralMark /></span>
           <span>
-            <span className="brand-name">Golden Hour</span>
+            <span className="brand-name">Surprise</span>
             <span className="brand-caption">DIGITAL WEDDING STUDIO</span>
           </span>
         </a>

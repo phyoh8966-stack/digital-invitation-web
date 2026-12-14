@@ -18,9 +18,9 @@ export function ContactFooter() {
         </div>
       </section>
       <footer className="site-footer">
-        <a href="#" className="footer-brand"><FloralMark /> Golden Hour</a>
+        <a href="#" className="footer-brand"><FloralMark /> Surprise</a>
         <p>Made with <Heart size={12} fill="currentColor" /> for your forever.</p>
-        <span>© GOLDEN HOUR INVITATIONS</span>
+        <span>© Surprise INVITATIONS</span>
       </footer>
       <nav className="floating-contact" aria-label="Quick contact">
         <a href={siteConfig.messengerUrl} target="_blank" rel="noreferrer" aria-label="Contact us on Messenger">

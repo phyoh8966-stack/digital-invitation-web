@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Golden Hour Invitations", // လုပ်ငန်းနာမည် ပြောင်းလိုပါက ဒီနေရာမှာ ပြင်ပါ
+  name: "Surprise Invitations", // လုပ်ငန်းနာမည် ပြောင်းလိုပါက ဒီနေရာမှာ ပြင်ပါ
   title: "Digital Wedding Invitation Packages",
   description:
     "Beautiful, mobile-friendly digital wedding invitations made for your forever.",

@@ -3,10 +3,10 @@ import { siteConfig } from "@/config/site";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: `${siteConfig.title} | Golden Hour Invitations`,
+  title: `${siteConfig.title} | Surprise Invitations`,
   description: siteConfig.description,
   openGraph: {
-    title: `${siteConfig.title} | Golden Hour Invitations`,
+    title: `${siteConfig.title} | Surprise Invitations`,
     description: siteConfig.description,
     type: "website",
     locale: "my_MM",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteConfig.title} | Golden Hour Invitations`,
+    title: `${siteConfig.title} | Surprise Invitations`,
     description: siteConfig.description,
   },
 };
