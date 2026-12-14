@@ -10,8 +10,8 @@ import { Reveal } from "@/components/Reveal";
 import { SampleDemos } from "@/components/SampleDemos";
 
 export default function Home() {
-  const [showPackages, setShowPackages] = useState(false);
-  const [showSamples, setShowSamples] = useState(false);
+  const [showPackages, setShowPackages] = useState(true);
+  const [showSamples, setShowSamples] = useState(true);
 
   const handleOpenPackages = () => {
     setShowPackages(true);
@@ -34,6 +34,105 @@ export default function Home() {
         onViewSamples={handleOpenSamples}
       />
 
+      {/* Hero အောက်မှာ တိုက်ရိုက်ပေါ်မည့် Canva vs Custom Coding ကွာခြားချက် */}
+      <section
+        lang="my"
+        style={{
+          maxWidth: "960px",
+          margin: "0 auto",
+          padding: "2.5rem 1.25rem 1rem",
+        }}
+      >
+        <p
+          style={{
+            textAlign: "center",
+            fontSize: "0.85rem",
+            letterSpacing: "0.08em",
+            color: "#8C735B",
+            marginBottom: "1rem",
+            fontWeight: 600,
+          }}
+        >
+          CANVA EDITION VS CUSTOM CODING — ဘာတွေ ကွာခြားသလဲ?
+        </p>
+
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit, minmax(290px, 1fr))",
+            gap: "1.25rem",
+          }}
+        >
+          {/* Left Card: Canva Edition */}
+          <div
+            style={{
+              padding: "1.5rem",
+              borderRadius: "16px",
+              border: "1px solid rgba(184, 151, 104, 0.35)",
+              backgroundColor: "rgba(250, 246, 240, 0.75)",
+            }}
+          >
+            <span
+              style={{
+                display: "inline-block",
+                fontSize: "0.75rem",
+                padding: "3px 10px",
+                borderRadius: "999px",
+                backgroundColor: "rgba(184, 151, 104, 0.18)",
+                color: "#8C735B",
+                fontWeight: 600,
+                marginBottom: "0.6rem",
+              }}
+            >
+              INTERACTIVE WEB CARD
+            </span>
+            <h3 style={{ fontSize: "1.15rem", fontWeight: 600, marginBottom: "0.75rem" }}>
+              Canva Edition
+            </h3>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "0.55rem", fontSize: "0.92rem" }}>
+              <li>✦ <strong>စာအိတ်ပွင့် Animation</strong> ပါဝင်သော Luxury Card ဒီဇိုင်း</li>
+              <li>✦ Pre-wedding ဓာတ်ပုံ <strong>(၅ – ၈ ပုံ)</strong> နှင့် Love Story</li>
+              <li>✦ <strong>Google Form</strong> မှတစ်ဆင့် RSVP စာရင်းကောက်ယူခြင်း</li>
+              <li>✦ အချိန်တိုအတွင်း <strong>အမြန်ဆုံး</strong> ပြင်ဆင်အပ်နှံနိုင်ခြင်း</li>
+            </ul>
+          </div>
+
+          {/* Right Card: Custom Coding Web */}
+<div
+  style={{
+    padding: "1.5rem",
+    borderRadius: "16px",
+    border: "1px solid rgba(184, 151, 104, 0.55)",
+    backgroundColor: "#FAF6F0",
+  }}
+>
+  <span
+    style={{
+      display: "inline-block",
+      fontSize: "0.75rem",
+      padding: "3px 10px",
+      borderRadius: "999px",
+      backgroundColor: "#B89768",
+      color: "#FFFFFF",
+      fontWeight: 600,
+      marginBottom: "0.6rem",
+    }}
+  >
+    FULL WEBSITE SYSTEM
+  </span>
+  <h3 style={{ fontSize: "1.15rem", fontWeight: 600, marginBottom: "0.75rem" }}>
+    Custom Coding Web
+  </h3>
+  <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "0.55rem", fontSize: "0.92rem" }}>
+    <li>✦ <strong>Live Countdown Timer</strong> နှင့် ဓာတ်ပုံများစွာပါဝင်သော <strong>Photo Album</strong></li>
+    <li>✦ Website ပေါ်တွင် တိုက်ရိုက် <strong>RSVP & ဆုတောင်းစာ</strong> ပေးပို့နိုင်ခြင်း</li>
+    <li>✦ Theme အရောင်ပြောင်းလဲခြင်း နှင့် <strong>မြန်မာ / Eng (၂) ဘာသာ</strong> စနစ်</li>
+    <li>✦ မင်္ဂလာမောင်နှံနာမည်ဖြင့် <strong>သီးသန့် Website Link & QR Code</strong> ပါဝင်ခြင်း</li>
+  </ul>
+</div>
+        </div>
+      </section>
+
       {showPackages && (
         <section className="packages-section" id="packages">
           <Reveal className="section-heading">
@@ -43,79 +142,11 @@ export default function Home() {
               အမှတ်တရနေ့လေးကို ပိုမိုထူးခြားစေမယ့် Package ကို ရွေးချယ်လိုက်ပါ။
             </p>
           </Reveal>
-
           <PackageCards />
-
           <p className="packages-note" lang="my">
             Package အားလုံးတွင် ဖုန်း၊ Tablet နှင့် ကွန်ပျူတာများဖြင့် ကြည့်ရှုနိုင်သော
             Mobile-friendly ဖိတ်စာ Link ပါဝင်ပါသည်။
           </p>
-
-          <div
-            className="packages-note"
-            lang="my"
-            style={{
-              textAlign: "left",
-              maxWidth: "820px",
-              margin: "2rem auto 0",
-              padding: "1.5rem",
-              borderRadius: "16px",
-              border: "1px solid rgba(184, 151, 104, 0.35)",
-              backgroundColor: "rgba(250, 246, 240, 0.7)",
-            }}
-          >
-            <h3 style={{ fontSize: "1.1rem", fontWeight: 600, marginBottom: "0.6rem" }}>
-              Canva Edition နှင့် Custom Coding Web ဘာတွေ ကွာခြားသလဲ?
-            </h3>
-            <p style={{ marginBottom: "1rem", opacity: 0.85 }}>
-              မင်္ဂလာမောင်နှံတို့ စိတ်ကြိုက်ရွေးချယ်နိုင်ရန် ဖန်တီးမှုပုံစံ (၂) မျိုးလုံး၏
-              အားသာချက်များကို အောက်ပါအတိုင်း ခွဲခြားဖော်ပြပေးထားပါသည်—
-            </p>
-
-            <div style={{ display: "grid", gap: "1rem" }}>
-              <div>
-                <strong>1. Canva Edition (Interactive Web Card)</strong>
-                <ul style={{ marginTop: "0.35rem", paddingLeft: "1.25rem", lineHeight: 1.7 }}>
-                  <li>
-                    <strong>ဖန်တီးမှုပုံစံ :</strong> ဒီဇိုင်းအလှအပနှင့် စာအိတ်ဖွင့်လိုက်သကဲ့သို့
-                    Animation အပြင်အဆင်ကို အဓိကဦးစားပေးထားသော Interactive Card ပုံစံ ဖြစ်ပါသည်။
-                  </li>
-                  <li>
-                    <strong>အဓိက ပါဝင်ချက်များ :</strong> စာအိတ်ပွင့် Animation၊ နောက်ခံတေးဂီတ၊
-                    ဖိတ်ကြားလွှာနှင့် Love Story ဓာတ်ပုံများ၊ Google Map လမ်းညွှန်နှင့် Google Form
-                    မှတစ်ဆင့် RSVP စာရင်းပေးသွင်းခြင်းတို့ ပါဝင်ပါသည်။
-                  </li>
-                  <li>
-                    <strong>အသင့်တော်ဆုံးသူများ :</strong> ရိုးရှင်းလှပပြီး Animation ဆန်ဆန်
-                    ဖိတ်စာကတ်လေး ဖန်တီးလိုသူများနှင့် အချိန်တိုအတွင်း အမြန်အပ်နှံလိုသူများအတွက်
-                    အထူးသင့်တော်ပါသည်။
-                  </li>
-                </ul>
-              </div>
-
-              <div>
-                <strong>2. Custom Coding Web (Full Website System)</strong>
-                <ul style={{ marginTop: "0.35rem", paddingLeft: "1.25rem", lineHeight: 1.7 }}>
-                  <li>
-                    <strong>ဖန်တီးမှုပုံစံ :</strong> မင်္ဂလာပွဲအတွက် သီးသန့် Website တစ်ခုအဖြစ်
-                    Code ရေးသားဖန်တီးပေးထားသော စနစ်အပြည့်အစုံ ဖြစ်ပါသည်။
-                  </li>
-                  <li>
-                    <strong>အဓိက ပါဝင်ချက်များ :</strong> Live Countdown Timer၊ ဓာတ်ပုံများစွာ
-                    စုစည်းကြည့်ရှုနိုင်မည့် Photo Album၊ Website ပေါ်တွင် တိုက်ရိုက်ဖြည့်သွင်းနိုင်သော
-                    RSVP နှင့် ဆုတောင်းစာ (Blessing) စနစ်၊ Theme အရောင်ပြောင်းလဲခြင်းနှင့်
-                    မြန်မာ/English (၂) ဘာသာ ပြောင်းလဲဖတ်ရှုနိုင်ခြင်းတို့ ပါဝင်ပါသည်။
-                  </li>
-                  <li>
-                    <strong>အသင့်တော်ဆုံးသူများ :</strong> ဧည့်သည်များအနေဖြင့် Website ပေါ်တွင်
-                    တိုက်ရိုက် RSVP ပြုလုပ်စေလိုသူများ၊ Pre-wedding ဓာတ်ပုံအများအပြားကို Album
-                    သဖွယ် ပြသလိုသူများနှင့် ကိုယ်ပိုင်စိတ်ကြိုက် Feature များ ထည့်သွင်းလိုသူများအတွက်
-                    အသင့်တော်ဆုံး ဖြစ်ပါသည်။
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </div>
         </section>
       )}
 
